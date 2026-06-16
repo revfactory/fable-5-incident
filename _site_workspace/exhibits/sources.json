@@ -1,0 +1,325 @@
+{
+  "_meta": {
+    "source_files": ["_workspace/05_report_20260615.md (출처 목록)"],
+    "extracted_note": "원본 '출처 목록' 섹션의 6개 분류 헤더를 그대로 카테고리로 사용. URL은 원문 그대로 옮김(생성·수정 금지). 일부 URL은 원문에서 '...'로 생략 표기되어 있어 그대로 보존하고 note에 명시. 페이월·URL 미기재 항목은 url:null + note. confidence는 원본 본문/타임라인/팩트체크가 부여한 등급을 반영하되, 명시 등급이 없으면 카테고리 특성으로 보수 추정(공식=high, 단일 비공식=low)."
+  },
+  "categories": [
+    {
+      "category": "공식 (Anthropic)",
+      "items": [
+        {
+          "title": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5",
+          "url": "https://www.anthropic.com/news/fable-mythos-access",
+          "date": "2026-06-12",
+          "confidence": "high",
+          "note": "공개 중단 공식 성명. 본문 ①②③④ 다중 교차 근거."
+        },
+        {
+          "title": "(동 성명, OpenAI GPT-5.5 거명 부분)",
+          "url": "https://www.anthropic.com/news/fable-mythos-access",
+          "date": "2026-06-12",
+          "confidence": "high",
+          "note": "위 성명과 동일 URL. GPT-5.5 거명·jailbreak 반박 부분."
+        },
+        {
+          "title": "Claude Fable 5 and Claude Mythos 5 (모델 공개)",
+          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+          "date": "2026-06-09",
+          "confidence": "high",
+          "note": null
+        },
+        {
+          "title": "개발자 문서",
+          "url": "https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5",
+          "date": null,
+          "confidence": "high",
+          "note": null
+        },
+        {
+          "title": "변경로그",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "date": null,
+          "confidence": "high",
+          "note": null
+        },
+        {
+          "title": "상태페이지 인시던트",
+          "url": "https://status.claude.com/",
+          "date": "2026-06-13",
+          "confidence": "high",
+          "note": "인시던트 게시 시각 2026-06-13 00:50 UTC."
+        }
+      ]
+    },
+    {
+      "category": "언론",
+      "items": [
+        {
+          "title": "WSJ \"Anthropic dispatches staff to D.C., racing to resolve AI export restrictions\"",
+          "url": "https://www.msn.com/en-us/money/other/anthropic-dispatches-staff-to-dc-racing-to-resolve-ai-export-restrictions/ar-AA25DnWD",
+          "date": "2026-06-15",
+          "confidence": "medium",
+          "note": "원문 날짜 '2026-06-15경'. MSN 경유."
+        },
+        {
+          "title": "Reuters \"Anthropic disables top-tier AI models after US order limiting foreign access\" (Mrinmay Dey·Jeffrey Dastin·Chris Thomas)",
+          "url": "https://www.msn.com/en-ca/money/topstories/anthropic-disables-top-tier-ai-models-after-us-order-limiting-foreign-access/ar-AA25wSEm",
+          "date": "2026-06-12",
+          "confidence": "high",
+          "note": "MSN 경유. 통신사 스트레이트, 공식과 교차."
+        },
+        {
+          "title": "CNBC \"Anthropic disables access to Fable 5 and Mythos 5 to comply with government directive\"",
+          "url": "https://www.cnbc.com/2026/06/12/anthropic-disables-access-to-fable-5-and-mythos-5-to-comply-with-government-directive.html",
+          "date": "2026-06-12",
+          "confidence": "high",
+          "note": null
+        },
+        {
+          "title": "WSJ \"Anthropic halts access to top AI models after US ban on foreign use\"",
+          "url": null,
+          "date": "2026-06-12",
+          "confidence": "medium",
+          "note": "원문 'MSN 경유, 페이월', 날짜 '2026-06-12~13경'. URL 미기재(페이월)."
+        },
+        {
+          "title": "The Verge \"Anthropic cuts off Fable 5 and Mythos 5 access following government order\"",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/949553/anthropic-fable-5-mythos-5-government-national-security",
+          "date": "2026-06-14",
+          "confidence": "medium",
+          "note": "원문 날짜 '2026-06-14경'. 차단 대상 'foreign nations' 표기로 공식 'foreign national'과 용어 상충(⚠️)."
+        },
+        {
+          "title": "TechCrunch(MSN) \"Anthropic's safety warnings may have just backfired\"",
+          "url": "https://www.msn.com/en-us/news/technology/anthropic-s-safety-warnings-may-have-just-backfired.../ar-AA25wm5E",
+          "date": "2026-06-13",
+          "confidence": "medium",
+          "note": "원문 URL에 '...' 생략 표기 포함(원문 표기 그대로 보존). 날짜 '2026-06-13경'. 인용은 🟢, 프레임은 🟡."
+        },
+        {
+          "title": "Decrypt \"The Internet Is Furious at Anthropic After Claude Fable 5 Release\" (Jose Antonio Lanz)",
+          "url": "https://decrypt.co/370688/internet-furious-anthropic-claude-mythos-fable-5",
+          "date": "2026-06-10",
+          "confidence": "high",
+          "note": "코어 사실 🟢, '정확히 2배' 토큰 수치는 단일 출처 과장 가능(🟡)."
+        },
+        {
+          "title": "TechTimes \"US Government Pulls Anthropic's Fable 5 Offline: Now Come the Refunds\"",
+          "url": "https://www.techtimes.com/articles/318342/20260613/...htm",
+          "date": "2026-06-13",
+          "confidence": "medium",
+          "note": "원문 URL에 '...' 생략 표기 포함(원문 표기 그대로 보존). '환불' 프레임은 🟡."
+        },
+        {
+          "title": "The Verge \"Anthropic releases its first Mythos-class model Claude Fable\"",
+          "url": "https://www.theverge.com/news/946725/anthropic-releases-claude-fable-5-mythos",
+          "date": "2026-06-10",
+          "confidence": "medium",
+          "note": "원문 날짜 '2026-06-10경'."
+        },
+        {
+          "title": "VentureBeat \"Anthropic blocks all public access to Claude Fable 5, Mythos 5...\"",
+          "url": "https://venturebeat.com/technology/anthropic-blocks-all-public-access...",
+          "date": "2026-06-14",
+          "confidence": "medium",
+          "note": "원문 제목·URL에 '...' 생략 표기 포함(원문 표기 그대로 보존). 날짜 '2026-06-14경'. fetch 차단으로 본문 미확인."
+        },
+        {
+          "title": "Ars Technica \"Anthropic shuts down Fable, Mythos models following Trump admin directive\"",
+          "url": "https://arstechnica.com/ai/2026/06/anthropic-shuts-down-fable-mythos-models-following-trump-admin-directive/",
+          "date": "2026-06-14",
+          "confidence": "medium",
+          "note": "원문 날짜 '2026-06-14경'. fetch 차단으로 본문 미확인."
+        },
+        {
+          "title": "Mathrubhumi \"The code that scared Washington\"",
+          "url": "https://english.mathrubhumi.com/technology/anthropic-suspends-fable-5-mythos-5-us-national-security-order-s2x676oq",
+          "date": "2026-06-14",
+          "confidence": "medium",
+          "note": "원문 날짜 '2026-06-14경'."
+        }
+      ]
+    },
+    {
+      "category": "산업·트리거 보도",
+      "items": [
+        {
+          "title": "BeInCrypto(Yahoo) \"Amazon Warning Triggered Anthropic's Shutdown\" (Kamina Bashir)",
+          "url": "https://www.yahoo.com/news/politics/articles/amazon-warning-triggered-anthropic-shutdown-080733607.html",
+          "date": "2026-06-14",
+          "confidence": "caution",
+          "note": "이해충돌(Amazon=최대 투자자·이사·인프라·잠재 경쟁자) + Jassy 직접 인용 미확인 + 신고 대상 인물 상충. '보도된 주장'으로 한정."
+        },
+        {
+          "title": "AI타임스 \"앤트로픽 최신 모델 해외 사용 중단은 아마존 제보가 발단\"",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=211701",
+          "date": "2026-06-14",
+          "confidence": "caution",
+          "note": "Amazon 트리거설 보도. 이해충돌·인물 상충 단서 필수."
+        },
+        {
+          "title": "industry 보도(Tech Times/Moneycontrol/Yahoo) — Jassy 신고·$13B·$965B·IPO 수치",
+          "url": null,
+          "date": null,
+          "confidence": "low",
+          "note": "원문 URL 미기재. 단일 계통·타 파일 미교차(🟠). 인용 시 '보도 기준·미교차 수치'로 한정."
+        },
+        {
+          "title": "David Sacks 인용",
+          "url": "https://finance.yahoo.com/sectors/technology/articles/anthropic-fable-5-ban-sparks-054634095.html",
+          "date": "2026-06-15",
+          "confidence": "caution",
+          "note": "원문 표기 'finance.yahoo.com/...'(스킴 미기재, https로 보존). VC↔정부 직책 중첩 이해충돌 가능."
+        }
+      ]
+    },
+    {
+      "category": "커뮤니티 (Hacker News)",
+      "items": [
+        {
+          "title": "HN 메인 중단 스레드(id 48511072)",
+          "url": "https://news.ycombinator.com/item?id=48511072",
+          "date": "2026-06-13",
+          "confidence": "high",
+          "note": "3,126pts/2,293댓글, 커뮤니티 최대 규모=이슈 피크. HN 단일 플랫폼."
+        },
+        {
+          "title": "HN 런칭 스레드(id 48463808)",
+          "url": "https://news.ycombinator.com/item?id=48463808",
+          "date": "2026-06-09",
+          "confidence": "high",
+          "note": "2,621pts/2,152댓글. HN 단일."
+        },
+        {
+          "title": "HN AWS Bedrock 데이터 공유 스레드(id 48473166)",
+          "url": "https://news.ycombinator.com/item?id=48473166",
+          "date": "2026-06-10",
+          "confidence": "high",
+          "note": "423pts. 프라이버시·GDPR 우려."
+        },
+        {
+          "title": "HN endorlabs \"mid-tier coding\" 스레드(id 48492210)",
+          "url": "https://news.ycombinator.com/item?id=48492210",
+          "date": "2026-06-11",
+          "confidence": "high",
+          "note": "405pts. 스레드 실존·반박 존재는 🟢, 벤치마크 수치는 🟠."
+        },
+        {
+          "title": "HN 상태페이지 스레드(id 48511121)",
+          "url": "https://news.ycombinator.com/item?id=48511121",
+          "date": null,
+          "confidence": "medium",
+          "note": "원문 날짜 미기재."
+        },
+        {
+          "title": "HN Amazon 루머 스레드(id 48518776)",
+          "url": "https://news.ycombinator.com/item?id=48518776",
+          "date": "2026-06-13",
+          "confidence": "medium",
+          "note": "스레드 실존은 🟡이나 12pts·루머성. 커뮤니티 자체가 '원 출처 WSJ 미링크' 지적."
+        },
+        {
+          "title": "HN isaacus 스레드(id 48512915)",
+          "url": "https://news.ycombinator.com/item?id=48512915",
+          "date": null,
+          "confidence": "medium",
+          "note": "원문 날짜 미기재."
+        }
+      ]
+    },
+    {
+      "category": "국내 (한국어)",
+      "items": [
+        {
+          "title": "ZDNet Korea \"美, 앤트로픽 최신 모델 전면 차단…'소버린 AI' 논의 다시 불붙나\"",
+          "url": "https://zdnet.co.kr/view/?no=20260614125412",
+          "date": "2026-06-14",
+          "confidence": "low",
+          "note": "한국 기관(삼성·SK하이닉스·SKT·KISA) Glasswing 노출은 ZDNet Korea 단독 보도·영어권/공식 미교차(🟠). 보도 자체는 실존."
+        },
+        {
+          "title": "클리앙 \"페이블 사태가 HBM 슈퍼사이클을 부른다면?\"",
+          "url": "https://www.clien.net/service/board/park/19209347",
+          "date": "2026-06-14",
+          "confidence": "low",
+          "note": "국내 HBM 수혜론. 댓글에 'AI 작성 티' 비판·증류 반박 공존."
+        },
+        {
+          "title": "velog \"드디어 공개된 Mythos, 근데 토큰이 녹는다\"(@dbwls)",
+          "url": "https://velog.io/@dbwls/...",
+          "date": "2026-06-13",
+          "confidence": "low",
+          "note": "원문 URL에 '...' 생략 표기 포함(원문 표기 그대로 보존). 날짜 '2026-06-13경'. 개발자 실사용 불만."
+        },
+        {
+          "title": "PyTorch 한국 사용자 모임(9bow)",
+          "url": "https://discuss.pytorch.kr/t/anthropic-claude-fable-5-mythos-5/10630",
+          "date": "2026-06-09",
+          "confidence": "low",
+          "note": "ExploitBench 78.0% 등 벤치마크 수치는 단일 커뮤니티 출처·미확인(🟠)."
+        },
+        {
+          "title": "클리앙 \"엔트로픽 차단 사태는 미국정부의 기업 때리기 같은 느낌\"(aodoena)",
+          "url": "https://www.clien.net/service/board/park/19208960",
+          "date": "2026-06-14",
+          "confidence": "low",
+          "note": "정치적·음모론적 해석."
+        },
+        {
+          "title": "ZDNet Korea \"앤트로픽, 미국 정부 지침에 '페이블 5' 서비스 전면 중단\"",
+          "url": "https://zdnet.co.kr/view/?no=20260613201028",
+          "date": "2026-06-13",
+          "confidence": "medium",
+          "note": null
+        },
+        {
+          "title": "AI타임스 \"숨겨진 가드레일 사과\"",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=211642",
+          "date": "2026-06-12",
+          "confidence": "medium",
+          "note": "사일런트 세이프가드 인정·사과 보도."
+        },
+        {
+          "title": "AI타임스 \"과도한 보안 차단·성능 제한 논란\"",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=211603",
+          "date": "2026-06-11",
+          "confidence": "medium",
+          "note": null
+        },
+        {
+          "title": "velog \"비개발자의 Claude Code 일지 #64\"(@papapat) / \"AI Tool Updates\"(@hyuckjin)",
+          "url": null,
+          "date": null,
+          "confidence": "low",
+          "note": "원문 URL 미기재. 개인 블로그 글 2건 묶음 표기."
+        }
+      ]
+    },
+    {
+      "category": "학계·소셜",
+      "items": [
+        {
+          "title": "Andy Arditi \"Thoughts on Claude Fable's silent safeguards\"",
+          "url": "https://www.lesswrong.com/posts/sSyLyc3KDQzboQGWS/thoughts-on-claude-fable-s-silent-safeguards",
+          "date": "2026-06-10",
+          "confidence": "medium",
+          "note": "검증 가능한 학계 사례지만 3종 단서: (a) 6/10로 정부 차단 이전, (b) 주제가 사일런트 세이프가드, (c) Anthropic AI Safety 펠로우(부분 내부자). 순수 외부 학계로 미집계."
+        },
+        {
+          "title": "Gary Marcus \"Breaking news: US Commerce Department...\"",
+          "url": "https://garymarcus.substack.com/p/breaking-news-us-commerce-department",
+          "date": "2026-06-13",
+          "confidence": "medium",
+          "note": "비학계·정책 논평으로 분류(기관 자격 미표기)."
+        },
+        {
+          "title": "소셜(X) 인용 8건 — Testing Catalog 매체 임베드 경유 (@testingcatalog, @koltregaskes, @AndrewCurran_, @kimmonismus, @Scobleizer, @svembu, @AlexFinn, @AnthropicAI(9to5Mac 인용))",
+          "url": "https://testingcatalog.com/",
+          "date": "2026-06-13",
+          "confidence": "low",
+          "note": "X 직접 접근 차단으로 Testing Catalog 매체 임베드 경유 수집. 인게이지먼트 수치 전부 미확인(🟠)."
+        }
+      ]
+    }
+  ]
+}

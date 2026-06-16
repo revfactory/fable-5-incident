@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  fable5-showcase base template — web-builder 시작점.
+  이 골격을 채워 site/index.html을 만든다. data.js는 별도 파일에서 window.EXHIBITS로 주입.
+  섹션 순서·id는 design-system.md의 IA와 일치시킬 것. 외부 라이브러리 금지(자체완결).
+-->
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fable 5 Incident Archive — 공개 제한 사건 리서치 쇼케이스</title>
+  <meta name="description" content="Anthropic Fable 5 / Mythos 5 공개 제한 사건에 대한 다중 에이전트 리서치 쇼케이스. 타임라인·감성·내러티브·팩트체크·출처." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 미세 그리드 배경 레이어 -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- 상단 고정 nav -->
+  <header class="site-nav">
+    <span class="nav-brand">fable5://incident-archive</span>
+    <nav aria-label="섹션 내비게이션">
+      <a href="#facts">facts</a>
+      <a href="#timeline">timeline</a>
+      <a href="#sentiment">sentiment</a>
+      <a href="#narratives">narratives</a>
+      <a href="#quotes">quotes</a>
+      <a href="#factcheck">factcheck</a>
+      <a href="#sources">sources</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero / boot sequence -->
+    <section id="hero" class="hero">
+      <pre class="boot-log" aria-hidden="true"></pre>
+      <h1 class="hero-title"></h1>
+      <p class="hero-sub"></p>
+      <ul class="hero-stats"></ul>
+    </section>
+
+    <!-- 2. 핵심 사실 카드 -->
+    <section id="facts" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> cat keyfacts.json</h2>
+      <div class="facts-grid" id="facts-grid"></div>
+    </section>
+
+    <!-- 3. 인터랙티브 타임라인 -->
+    <section id="timeline" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> tail -f timeline.json</h2>
+      <div class="timeline-filters" id="timeline-filters"></div>
+      <ol class="timeline" id="timeline-list"></ol>
+      <div class="reaction-speed" id="reaction-speed"></div>
+    </section>
+
+    <!-- 4. 감성 대시보드 -->
+    <section id="sentiment" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> analyze sentiment.json</h2>
+      <div class="sentiment-grid">
+        <div class="sentiment-donut" id="sentiment-donut"></div>
+        <div class="sentiment-groups" id="sentiment-groups"></div>
+      </div>
+      <div class="domestic-global" id="domestic-global"></div>
+    </section>
+
+    <!-- 5. 지배 내러티브 -->
+    <section id="narratives" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> grep narratives.json</h2>
+      <div class="narratives-grid" id="narratives-grid"></div>
+    </section>
+
+    <!-- 6. 반응 인용 월 -->
+    <section id="quotes" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> cat quotes.json</h2>
+      <div class="quote-tabs" id="quote-tabs"></div>
+      <div class="quote-wall" id="quote-wall"></div>
+    </section>
+
+    <!-- 7. 신뢰도·팩트체크 패널 -->
+    <section id="factcheck" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> verify factcheck.json</h2>
+      <div class="grade-summary" id="grade-summary"></div>
+      <div class="warnings" id="warnings"></div>
+    </section>
+
+    <!-- 8. 출처 투명성 -->
+    <section id="sources" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> ls sources.json</h2>
+      <div class="source-filters" id="source-filters"></div>
+      <div class="source-list" id="source-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fable 5 Incident Archive · 데이터 기준 2026-06-12~15 · 12 research agents · QA 13/13</p>
+    <p class="footer-note">본 사이트는 Fable 5 <em>공개 제한 사건</em>에 대한 리서치 쇼케이스이며, 모든 수치·인용은 _workspace 리서치 산출물에서 추출됨. 비율은 정성 추정.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

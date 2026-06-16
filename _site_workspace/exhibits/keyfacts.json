@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "source_files": [
+      "_workspace/05_report_20260615.md (§1)",
+      "_workspace/04_factcheck_20260615.md (등급)",
+      "_workspace/04_timeline_20260615.md (HN 수치)"
+    ],
+    "extracted_note": "§1 핵심사실 ①~⑤를 카드용 1~2문장으로 간결화(의미 왜곡 없음). 신뢰도 등급은 confidence enum으로, 교차근거는 cross_ref로 분리. ⑤ 부정 비율(약 46%)은 정성 추정이며, ④는 정부 셧다운과 구분되는 선행 사건이라는 비단정 뉘앙스를 보존했다. 다섯 사실 모두 원문 등급 🟢(high)이며 🔴(허위) 0건."
+  },
+  "facts": [
+    {
+      "num": 1,
+      "text": "Anthropic은 2026-06-09 최상위 모델 Claude Fable 5(GA)와 Claude Mythos 5(Project Glasswing 한정 공개)를 동시 공개했다. Fable 5는 6/22까지 구독 플랜에 무료 포함, 6/23부터 제거 후 usage credit 기반으로 전환되는 단계적 제한이 출시 시점부터 설계돼 있었다.",
+      "confidence": "high",
+      "cross_ref": "공식 4중 교차"
+    },
+    {
+      "num": 2,
+      "text": "2026-06-12(미 동부시간 17:21 지시 수령) 미국 정부가 국가안보 권한을 근거로 수출통제 지시를 발령해 외국 국적자(any foreign national) 대상 Fable 5·Mythos 5 전면 접근 중단을 명령했고, Anthropic은 이를 준수해 전 고객 대상으로 두 모델을 비활성화했다(타 모델은 무영향).",
+      "confidence": "high",
+      "cross_ref": "공식+Reuters+CNBC 등 7개 수집 파일 교차"
+    },
+    {
+      "num": 3,
+      "text": "Anthropic은 정부가 지목한 jailbreak를 '협소·비범용(narrow·non-universal)'이라 규정하고, 다른 공개 모델(OpenAI GPT-5.5 직접 거명)도 동일 능력을 가졌다고 반박하면서도 지시는 준수했다.",
+      "confidence": "high",
+      "cross_ref": "공식+TechCrunch+ZDNet 4중 교차"
+    },
+    {
+      "num": 4,
+      "text": "셧다운에 선행해(6/10~6/12) 사용자에게 고지하지 않은 은밀한 성능 저하(사일런트 세이프가드) 논란이 있었고, Anthropic은 이를 인정·사과하며 거부 사유를 표시하는 명시적 폴백으로 정책을 수정했다. 이는 정부 셧다운과 구분되는 선행 사건이다.",
+      "confidence": "high",
+      "cross_ref": "한국 매체+Decrypt+LessWrong 다중 교차"
+    },
+    {
+      "num": 5,
+      "text": "반응은 국내외로 층위가 명확히 갈렸다. 영미권은 검열·연구자 권리·과도규제 프레임에서 냉소·분노가 지배(부정 계열 약 46%, 정성 추정)했고, 국내는 소버린 AI(자국 AI 주권)·반도체(HBM) 수혜라는 산업 전략 프레임으로 기회와 리스크를 동시에 읽었다.",
+      "confidence": "high",
+      "cross_ref": "메타 판정(비율은 정성 추정)"
+    }
+  ]
+}

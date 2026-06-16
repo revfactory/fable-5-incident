@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "source_files": ["_workspace/04_factcheck_20260615.md"],
+    "extracted_note": "본 검증은 WebSearch 비활성 환경에서 7개 수집 파일 간 교차로만 등급을 부여했다. 🟢 고신뢰는 Anthropic 공식 채널 단문 직접 인용 + 둘 이상 파일 일관 항목에 한정. 등급 건수는 원본 요약 테이블 그대로 옮겼으며(🟢7·🟡8·🟠9·🔴0·⚠️6) 추정하지 않았다. 🔴 허위 0건은 모든 수집 파일이 미확인 항목을 정직하게 분리·표기하고 교차 확인 실패 인용을 자발 제외했음을 보여주는 투명성의 증거다."
+  },
+  "grades": [
+    {
+      "grade": "high",
+      "emoji": "🟢",
+      "label": "고신뢰 (Confirmed)",
+      "count": 7,
+      "meaning": "공식 단문 인용 + 복수 파일 교차 일치"
+    },
+    {
+      "grade": "medium",
+      "emoji": "🟡",
+      "label": "중신뢰 (Probable)",
+      "count": 8,
+      "meaning": "신뢰 가능한 단일/소수 출처, 직접 반박 없음"
+    },
+    {
+      "grade": "low",
+      "emoji": "🟠",
+      "label": "저신뢰 (Unverified)",
+      "count": 9,
+      "meaning": "검증 불가·단일 비공식 출처·메타데이터 의존 / ❓미확인 포함"
+    },
+    {
+      "grade": "false",
+      "emoji": "🔴",
+      "label": "허위 (False)",
+      "count": 0,
+      "meaning": "명백한 반박 증거를 가진 날조 항목 — 해당 없음(투명성의 증거)"
+    },
+    {
+      "grade": "caution",
+      "emoji": "⚠️",
+      "label": "의심·주의 (Caution)",
+      "count": 6,
+      "meaning": "허위는 아니나 상충·이해충돌·과장·맥락 주의 필요"
+    }
+  ],
+  "warnings": [
+    {
+      "id": "C-1",
+      "title": "Jassy 신고 대상 인물 상충",
+      "grade": "caution",
+      "note": "산업 파일=재무장관 Scott Bessent / BeInCrypto·언론=National Cyber Director Sean Cairncross + Commerce Howard Lutnick / 한국 매체=\"미 고위 관계자\". 단일 인물로 확정 금지, \"(상충)\" 병기."
+    },
+    {
+      "id": "C-2",
+      "title": "Amazon/Jassy 트리거설 (이해충돌)",
+      "grade": "caution",
+      "note": "Amazon은 Anthropic 최대 투자자·이사·인프라 제공자·잠재 경쟁자. 트리거 주장 인용 시 이해충돌 반드시 명기. Jassy 직접 인용문은 미확인(행위만 보도)."
+    },
+    {
+      "id": "C-3",
+      "title": "벤치마크 수치 (ExploitBench 78.0%, Hebbia·ViBench 최고점, Stripe 5천만 줄)",
+      "grade": "caution",
+      "note": "전부 Anthropic 측 주장 또는 단일 커뮤니티 출처. ExploitBench 78.0%는 PyTorch-kr 단일 출처. 독립 검증 0건. HN endorlabs는 mid-tier·방법론 결함 반박(상충). \"회사 주장\" 명시."
+    },
+    {
+      "id": "C-4",
+      "title": "24시간 후속 발표 약속의 미이행",
+      "grade": "caution",
+      "note": "6/12 성명의 \"24시간 내 추가 공유\" 약속이 6/15 공식 채널에 미게시(❓미확인). 단, X 등 접근 불가 채널 가능성 존재. \"공식 채널 미확인\"으로 한정."
+    },
+    {
+      "id": "C-5",
+      "title": "Project Glasswing 한국 기관(삼성·SK하이닉스·SKT·KISA) 노출",
+      "grade": "caution",
+      "note": "ZDNet Korea 단일 출처. 영어권/공식 어디서도 미확인. 한국 보도 단독성 명기, \"단독 보도\" 처리."
+    },
+    {
+      "id": "C-6",
+      "title": "Decrypt \"은밀한 성능 저하\"·\"2배 토큰 소모\"",
+      "grade": "caution",
+      "note": "Anthropic이 6/12 사일런트 세이프가드를 인정·사과(한국 매체 교차)하므로 코어 사실은 성립하나, \"정확히 2배\" 수치는 단일 출처 과장 가능."
+    }
+  ]
+}

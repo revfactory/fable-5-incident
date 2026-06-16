@@ -1,0 +1,219 @@
+{
+  "_meta": {
+    "source_files": [
+      "_workspace/03_community_20260615.md",
+      "_workspace/03_social_20260615.md",
+      "_workspace/03_korean_20260615.md"
+    ],
+    "extracted_note": "HN은 실수집 단일 플랫폼(Reddit/Lemmy/Discord 봇 차단으로 미수집), 본문 일부는 Algolia API 절삭 요약본이라 부분 인용. social의 X 발언은 Testing Catalog 매체 임베드 교차확인분으로 핸들·핵심부는 확인되나 개별 인게이지먼트 수치는 미확인이므로 본문에서 제외하고 confidence를 medium으로. korean은 뉴스 보도 요지가 아닌 커뮤니티/실사용 발언 위주로 선별. 모든 인용은 원본 .md에 실재하는 발언만 사용하고 수치·문구를 지어내지 않음. 욕설성 표현은 없었음."
+  },
+  "quotes": [
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/nl",
+      "text": "Anthropic은 SB-53 입법을 공개 지지하고 규제를 선호해 왔다 — 이번 정부 차단은 자초한 결과다.",
+      "context": "메인 중단 스레드의 '자업자득' 프레임 대표 댓글",
+      "sentiment": "negative",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/cobbal",
+      "text": "결국 이 사태 자체가 모델 '보안성'에 대한 마케팅이 된다.",
+      "context": "메인 중단 스레드 — 차단의 역설적 마케팅 효과론",
+      "sentiment": "mixed",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/bjord",
+      "text": "Mythos는 너무 위험해서 일반 공개를 못 한다더니?",
+      "context": "Fable 5 런칭 스레드 — 안전 메시지 모순 지적",
+      "sentiment": "negative",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/rvz",
+      "text": "They got me with their fear marketing and fundraising calls.",
+      "text_ko": "그들의 공포 마케팅과 펀딩용 모금 콜에 낚였다.",
+      "context": "Fable 5 런칭 스레드 — 냉소적 불만",
+      "sentiment": "negative",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/hodgehog11",
+      "text": "Opus로 돌아갔는데, Fable에 시키던 걸 전혀 못 한다.",
+      "context": "차단 이후(06-15) 산발 댓글 — 능력 격차로 작업 품질 저하 호소",
+      "sentiment": "negative",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/consumer451",
+      "text": "이걸 어떻게 구현하고 검증하나? 해외에 거주하는 미국 시민은 계속 쓸 수 있는 건가?",
+      "context": "차단 직후 댓글 — 'foreign national' 차단의 실행·검증 가능성 의문",
+      "sentiment": "neutral",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "HN",
+      "channel_label": "Hacker News",
+      "author": "u/thunderbong",
+      "text": "OpenAI와 Anthropic이 망한 뒤에도 오픈소스 LLM 작업자들은 계속 있을 것이다.",
+      "context": "isaacus 블로그 스레드 — 오픈소스·온프레미스 대안 담론",
+      "sentiment": "mixed",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "social",
+      "channel_label": "X (Twitter)",
+      "author": "@testingcatalog",
+      "text": "BREAKING: US government directed Anthropic to ban access to Claude Fable 5 and Claude Mythos 5 to non US citizens...",
+      "text_ko": "속보: 미국 정부가 Anthropic에 비(非)미국 시민에 대한 Claude Fable 5·Mythos 5 접근 차단을 지시했다...",
+      "context": "사건을 최초 확산시킨 속보 — 다수 계정이 이 프레임을 인용",
+      "sentiment": "neutral",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "social",
+      "channel_label": "X (Twitter)",
+      "author": "@AndrewCurran_",
+      "text": "According to Grok, Andrej Karpathy is an EB-1 extraordinary ability green card recipient, not a US citizen...",
+      "text_ko": "Grok에 따르면 안드레이 카파시는 EB-1 특기자 영주권자이지 미국 시민이 아니다 — (그렇다면 그도 차단 대상).",
+      "context": "시민권 기준 차단의 모순 풍자 — 유명 연구자조차 차단 대상",
+      "sentiment": "negative",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "social",
+      "channel_label": "X (Twitter)",
+      "author": "@kimmonismus",
+      "text": "US government directive to suspend access to Fable 5 and Mythos 5. To explain in detail why this is a precedent...",
+      "text_ko": "Fable 5·Mythos 5 접근을 중단시킨 미국 정부 지침. 이것이 왜 위험한 선례인지 자세히 설명하자면...",
+      "context": "대형 AI 어그리게이터 — 선례(precedent) 위험성 경고 스레드",
+      "sentiment": "negative",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "social",
+      "channel_label": "X (Twitter)",
+      "author": "@svembu",
+      "text": "This is big: all access to Mythos and Fable AI models disabled for everyone outside America...",
+      "text_ko": "이건 큰일이다: 미국 밖의 모든 사람에게 Mythos·Fable 접근이 차단됐다...",
+      "context": "Zoho 창업자 — 기술 주권(technology sovereignty) 의제 제기",
+      "sentiment": "negative",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "social",
+      "channel_label": "X (Twitter)",
+      "author": "@AlexFinn",
+      "text": "This is your wakeup call. Anthropic just took down Fable 5. It's over...",
+      "text_ko": "이건 너희를 향한 각성의 경종이다. Anthropic이 방금 Fable 5를 내렸다. 끝났다...",
+      "context": "AI 크리에이터 — 위기감 자극 바이럴형 카피, 클로즈드 모델 의존 위험 환기",
+      "sentiment": "negative",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "social",
+      "channel_label": "X (Twitter)",
+      "author": "@Scobleizer",
+      "text": "Unprecedented. He warned everyone for the past two years that the government would take away our AI...",
+      "text_ko": "전례 없는 일이다. 정부가 우리의 AI를 빼앗을 거라고 그가 지난 2년간 모두에게 경고했었다...",
+      "context": "테크 인플루언서 — 경고가 현실화됐다는 톤, 정부 통제 대 개인 접근권 논쟁 증폭",
+      "sentiment": "negative",
+      "lang": "en",
+      "confidence": "medium"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "ZDNet Korea",
+      "text": "해외 AI 모델에 의존하는 구조에서는 기술 활용과 사업 전략이 해외 기업이나 정부의 정책 변수에 크게 흔들릴 수밖에 없다.",
+      "context": "소버린 AI 논쟁 재점화 — 삼성전자·SK하이닉스·SKT·KISA의 Project Glasswing 직접 노출 보도",
+      "sentiment": "negative",
+      "lang": "ko",
+      "confidence": "high"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "velog/@dbwls",
+      "text": "멋모르고 일을 시켰다가 10분 만에 5시간 한도를 거의 다 써버렸다. 가장 강력한 모델이지만, 강력함의 대가가 높다.",
+      "context": "개발자 실사용기 — 고단가($10/$50)+과민한 안전 필터 폴백으로 토큰 비용 급증",
+      "sentiment": "mixed",
+      "lang": "ko",
+      "confidence": "high"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "클리앙/데이스타777",
+      "text": "GPU가 아무리 빨라도 데이터를 못 먹여주면 굶어 죽는데, 그 밥을 떠먹여주는 게 HBM이다. 한국은 자체 LLM·HBM 왕관·재벌 자본을 모두 가진 킹메이커다.",
+      "context": "클리앙 — 사건을 한국 반도체(HBM)·소버린 AI '기회론'으로 해석",
+      "sentiment": "positive",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "클리앙/aodoena",
+      "text": "미국 정부가 주장하는 '너네 뚫렸어'는 터무니없다. Anthropic은 이미 안전성 검증을 마쳤고 Mythos 5는 공개도 안 했다 — 부당한 규제다.",
+      "context": "클리앙 — 미국 정부 조치를 '기업 때리기'로 보는 정치적·회의적 해석",
+      "sentiment": "negative",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "discuss.pytorch.kr/9bow",
+      "text": "Fable 5와 Mythos 5는 같은 가중치이고 안전장치 수준만 다르다. 사이버·생화학·증류 감지 분류기가 발동하면 Opus 4.8로 자동 전환된다.",
+      "context": "국내 대표 ML 커뮤니티의 기술 1차 정리 — 댓글엔 생화학 과도 제한·의료 폴백 불편 지적",
+      "sentiment": "mixed",
+      "lang": "ko",
+      "confidence": "high"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "AI타임스",
+      "text": "경쟁 기술 개발 시 성능을 저하시키는 것은 애플이 당신의 맥을 재부팅시키는 것과 다를 바 없다.",
+      "context": "'숨겨진 성능 제한' 논란 보도에 인용된 업계 비판 — MS는 사내 Copilot에서 Fable 5 제외",
+      "sentiment": "negative",
+      "lang": "ko",
+      "confidence": "medium"
+    },
+    {
+      "channel": "korean",
+      "channel_label": "국내 (한국 커뮤니티·매체)",
+      "author": "AI타임스",
+      "text": "아마존 CEO 앤디 재시가 미국 정부 고위 관계자에게 Fable 5·Mythos 5의 보안 취약점을 제보했고, 모델이 실제 침입용 익스플로잇 코드로 변환 가능하다고 지적했다.",
+      "context": "사건의 '발단(아마존 제보)' 추적 — 국내 매체가 강조한 경쟁사 갈등 구도",
+      "sentiment": "neutral",
+      "lang": "ko",
+      "confidence": "medium"
+    }
+  ]
+}

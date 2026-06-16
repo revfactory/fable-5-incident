@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  REACTIONS TO A SHUTDOWN — 창작 반응 갤러리월 (자체완결 정적 사이트)
+  데이터: data.js (window.GALLERY, gallery.json verbatim). 외부 CDN/프레임워크 의존 0.
+  멘탈모델: 사건 타임라인이 아니라 '창작 반응 카드를 벽에 거는 갤러리월'.
+-->
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REACTIONS TO A SHUTDOWN — Fable 5 셧다운 창작 반응 갤러리</title>
+  <meta name="description" content="Anthropic Fable 5 / Mythos 5 공개 제한(셧다운) 사건에 대해 사람들이 만든 창작적 반응 — 밈·바이럴·위트·비유·풍자·체험담·소신 20점을 거는 갤러리월. 모든 발언은 원본 출처에서 그대로 인용." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 미세 그리드 / 스캔라인 배경 레이어 -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+
+  <!-- 상단 고정 nav -->
+  <header class="site-nav">
+    <a class="nav-brand" href="#hero">
+      <span class="nav-cursor" aria-hidden="true">▌</span>fable5://reactions-to-a-shutdown
+    </a>
+    <nav aria-label="섹션 내비게이션">
+      <a href="#wall">wall</a>
+      <a href="#channels">channels</a>
+      <a href="#method">method</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO / BOOT SEQUENCE -->
+    <section id="hero" class="hero">
+      <pre class="boot-log" id="boot-log" aria-label="부팅 로그"></pre>
+      <h1 class="hero-title" id="hero-title"></h1>
+      <p class="hero-sub" id="hero-sub"></p>
+      <ul class="hero-stats" id="hero-stats"></ul>
+      <p class="hero-bridge" id="hero-bridge"></p>
+    </section>
+
+    <!-- 2. FORM FILTER (택소노미 칩) + CHANNEL LENS -->
+    <section id="controls" class="controls" aria-label="필터 컨트롤">
+      <div class="controls-head">
+        <h2 class="controls-title"><span class="prompt" aria-hidden="true">//</span> classify_by_form()</h2>
+        <p class="controls-note" id="controls-note">밈에서 소신까지, 7개의 결.</p>
+      </div>
+      <div class="form-filters" id="form-filters" role="group" aria-label="형식(form) 필터"></div>
+
+      <div class="lens-head">
+        <h2 class="controls-title"><span class="prompt" aria-hidden="true">//</span> channel_lens()</h2>
+        <p class="controls-note">같은 사건, 세 개의 번역 — HN · X · 국내.</p>
+      </div>
+      <div class="channel-filters" id="channel-filters" role="group" aria-label="채널 렌즈 필터"></div>
+    </section>
+
+    <!-- 3. GALLERY WALL (메인) -->
+    <section id="wall" class="wall-section">
+      <div class="wall-head">
+        <h2 class="section-title"><span class="prompt" aria-hidden="true">&gt;</span> render_wall()</h2>
+        <p class="wall-status" id="wall-status" aria-live="polite"></p>
+      </div>
+      <div class="gallery-wall" id="gallery-wall" aria-label="창작 반응 갤러리월"></div>
+      <div class="wall-empty" id="wall-empty" hidden>
+        <pre>&gt; no pieces in this slice.
+&gt; loosen the filter to see more reactions.</pre>
+      </div>
+    </section>
+
+    <!-- 4. METHOD / FABRICATION = 0 패널 -->
+    <section id="method" class="method-section">
+      <div class="method-banner">
+        <span class="method-eq" aria-hidden="true">FABRICATION = 0</span>
+        <p class="method-sub">모든 body·author는 원본 .md에 실재합니다. 분류·배치만이 큐레이션입니다.</p>
+      </div>
+      <details class="method-details">
+        <summary><span class="prompt" aria-hidden="true">&gt;</span> 어떻게 모았고, 무엇을 모으지 못했는가 — extracted_note</summary>
+        <p class="method-body" id="method-note"></p>
+      </details>
+      <details class="method-details">
+        <summary><span class="prompt" aria-hidden="true">&gt;</span> 날조 방지 정책 — fabrication_policy</summary>
+        <p class="method-body" id="method-policy"></p>
+      </details>
+    </section>
+
+    <!-- 5. CHANNEL 대비 요약 (보조) -->
+    <section id="channels" class="channels-section">
+      <h2 class="section-title"><span class="prompt" aria-hidden="true">$</span> cat channels.tsv</h2>
+      <div class="channel-breakdown" id="channel-breakdown" role="img" aria-label="채널별 반응 분포"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-line" id="footer-line"></p>
+    <p class="footer-sources" id="footer-sources"></p>
+    <p class="footer-note">큐레이션은 표현, 발언은 사실 — form 분류·카드화·배치는 연출이며 발언 내용 변경이 아닙니다.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+  Built With Fable — 창작물 갤러리월 (creation-builder 산출물).
+  사람들이 Fable 5 / Mythos 5를 써서 만든 결과물 30점을 전시.
+  데이터는 data.js의 window.CREATIONS(= creations.json 그대로)에서 주입. 외부 의존 0.
+-->
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Built With Fable — Fable 5로 만든 창작물 갤러리</title>
+  <meta name="description" content="3.5일의 공개 창에서 사람들이 Anthropic Fable 5 / Mythos 5를 써서 실제로 만든 결과물 30점. 코드 프로젝트·원샷 생성·에이전트·생성 아트·포팅·메타. 작동 상태를 정직하게 표기한 갤러리월." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 미세 그리드 배경 레이어 -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+
+  <!-- 상단 고정 nav -->
+  <header class="site-nav">
+    <a class="nav-brand" href="#hero"><span class="nav-cursor" aria-hidden="true"></span>fable5://built-with-fable</a>
+    <nav aria-label="섹션 내비게이션">
+      <a href="#wall">wall</a>
+      <a href="#controls">forms</a>
+      <a href="#method">method</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero / boot sequence -->
+    <section id="hero" class="hero">
+      <p class="hero-kicker"><span class="prompt">&gt;</span> scanning fable5-creations<span class="blink" aria-hidden="true">_</span></p>
+      <pre class="boot-log" id="boot-log" aria-label="부팅 로그"></pre>
+      <h1 class="hero-title" id="hero-title"></h1>
+      <p class="hero-sub" id="hero-sub"></p>
+      <ul class="hero-stats" id="hero-stats"></ul>
+      <p class="hero-bridge"><a href="#wall">// 무엇을 만들었나 — 30개의 결과물 &darr;</a></p>
+    </section>
+
+    <!-- 2. Controls / form filter -->
+    <section id="controls" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> filter --by-form</h2>
+      <p class="section-lede">form으로 갤러리를 걸러보세요. 카운트는 검증된 작품 수입니다.</p>
+      <div class="form-filters" id="form-filters" role="group" aria-label="form 필터"></div>
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+    </section>
+
+    <!-- 3. The wall -->
+    <section id="wall" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> ls -R ./creations</h2>
+      <div class="wall" id="wall"></div>
+      <p class="wall-empty" id="wall-empty" hidden>이 form에 해당하는 작품이 없습니다.</p>
+      <p class="section-bridge"><a href="#method">// 어떻게 모았나 — 6개 소스, 정직한 한계 &darr;</a></p>
+    </section>
+
+    <!-- 4. Method / collection notes -->
+    <section id="method" class="section">
+      <h2 class="section-title"><span class="prompt">$</span> cat collection-notes</h2>
+      <p class="method-window" id="method-window"></p>
+      <div class="method-grid">
+        <div class="method-access">
+          <h3 class="method-sub">source_access</h3>
+          <table class="access-table">
+            <thead>
+              <tr><th scope="col">소스</th><th scope="col">상태</th><th scope="col">비고</th></tr>
+            </thead>
+            <tbody id="access-tbody"></tbody>
+          </table>
+        </div>
+        <div class="method-notes">
+          <h3 class="method-sub">extracted_note</h3>
+          <p class="method-note" id="extracted-note"></p>
+          <h3 class="method-sub">fabrication_policy</h3>
+          <p class="method-note" id="fabrication-policy"></p>
+          <p class="method-callout">* 데모가 죽은 작품은 숨기지 않고 <strong>down</strong> / <strong>archived_only</strong>로 표기 — 정직성이 이 아카이브의 근거.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-meta"></p>
+    <p class="footer-note">
+      사람들이 Anthropic <strong>Fable 5 / Mythos 5</strong>를 <em>써서</em> 만든 결과물 갤러리.
+      소스 6종(hn · repo · blog · news · social · video) · Fable 5 공개 창 3.5일(2026-06-09~12) + 셧다운 직후 회고.
+      <span class="footer-policy">날조 0 정책 — 실재·작동 검증된 작품만, 미확인 수치 금지, 죽은 데모는 정직히 표기.</span>
+    </p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

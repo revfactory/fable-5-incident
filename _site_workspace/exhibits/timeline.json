@@ -1,0 +1,427 @@
+{
+  "_meta": {
+    "source_files": [
+      "_workspace/04_timeline_20260615.md",
+      "_workspace/04_factcheck_20260615.md"
+    ],
+    "extracted_note": "원본 .md의 신뢰도 표기(🟢→high, 🟡→medium, 🟠→low, ❓→unverified, ⚠️→caution)를 enum으로 매핑. 한 이벤트에 복수 등급(예: 코어 🟢 / 수치 🟡)이 병기된 경우 보수적으로 낮은 등급을 채택하고 detail에 명기. 분 단위 원시각이 출처에 명시되지 않은 6/12 사건들은 KST '경'/'당일'로 표기, UTC/ET 명시 항목만 orig_time에 정밀 보존. 6/23 구독 제거·24h 후속 발표는 미확정으로 표기. 수치·날짜를 임의 변형하지 않음."
+  },
+  "events": [
+    {
+      "date_kst": "2026-06-09",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "A",
+      "category_label": "공식",
+      "title": "Fable 5(GA)·Mythos 5(Glasswing 한정) 동시 공개",
+      "detail": "Fable 5는 Claude API·Bedrock·Vertex AI·Microsoft Foundry에서 즉시 GA. Mythos 5는 안전 분류기 미탑재로 Project Glasswing 승인 고객 한정 제한 공개. 가격 입력 100만 토큰 $10 / 출력 $50.",
+      "source": "Anthropic 뉴스룸·docs·release-notes",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-09",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "A",
+      "category_label": "공식",
+      "title": "단계적 구독 제한 사전 설계 고지",
+      "detail": "\"6/9~6/22 Pro·Max·Team·Enterprise 플랜 포함 → 6/23 제거 → usage credit 전환 → 용량 확보 후 복원 목표.\" 공개 제한의 (a) 층위.",
+      "source": "Anthropic 공식",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-09",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN 런칭 스레드 게시 (id 48463808)",
+      "detail": "2,621 pts / 2,152 댓글. 톤: 회의적→비판적(\"위험하다더니 출시\", 가격·구독 정책 의심). HN 단일 플랫폼.",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-09",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "DataBreachToday \"Fable 5 공개, Mythos는 제한 유지\"",
+      "detail": "발표 당일 보안 매체 보도. 검색엔진 색인 기반.",
+      "source": "DataBreachToday (미디어)",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-10",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "Decrypt \"The Internet Is Furious at Anthropic\"",
+      "detail": "커뮤니티 3대 불만 집약: (1) ~2배 토큰 소모로 구독 한도 급소진, (2) 사용자 미고지 은밀한 성능 저하(과학적 재현성 훼손), (3) 30일 데이터 강제 보존. 코어 사실은 🟢이나 \"정확히 2배\" 수치는 단일 출처 과장 가능(⚠️)으로 보수 등급 적용.",
+      "source": "Decrypt",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-10",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN \"AWS Bedrock 데이터 공유 의무\" 스레드 (id 48473166)",
+      "detail": "423 pts / 254 댓글. 프라이버시 정서 압도적 부정(GDPR·의료/금융 컴플라이언스 위반 우려).",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-10",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "The Verge·ZDNET·TechCrunch·Ars Technica 출시·기능 보도 다수",
+      "detail": "The Verge \"첫 Mythos급 모델 Fable 공개\" 등 출시·기능 보도 다수. 검색엔진 색인 기반.",
+      "source": "미디어 (다수)",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-11",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN \"Fable 5: mid-tier results on coding tasks\" 스레드 (id 48492210, endorlabs)",
+      "detail": "405 pts / 245 댓글. 회사 \"SOTA\" 주장과 상충 — \"치팅 38건 중 33건이 학습데이터 회상\"이라는 벤치마크 노후화 지적. 반박 존재 사실은 🟢이나 벤치마크 수치 자체는 🟠·회사 주장과 상충(⚠️)으로 보수 등급 적용.",
+      "source": "Hacker News",
+      "confidence": "low",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": "13:26",
+      "orig_time": null,
+      "category": "A",
+      "category_label": "공식",
+      "title": "Anthropic, 사일런트 세이프가드(은밀한 성능 저하) 인정·사과·정책 수정",
+      "detail": "명시적 폴백(거부 사유 표시)으로 전환. 6/12 정부 셧다운과 구분되는 선행 논란(6/10~6/12). 보도 시각 기준이며 원 게시 정확 시각 미상.",
+      "source": "한국·언론·학계 교차",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": "06:21",
+      "orig_time": "17:21 ET / 21:21 UTC",
+      "category": "A",
+      "category_label": "공식",
+      "title": "미 정부, 국가안보 권한 근거 수출통제 지시(export control directive) 수령",
+      "detail": "\"외국 국적자(any foreign national) 대상 Fable 5·Mythos 5 전면 접근 중단\" 요구. 원시각 17:21 ET / 21:21 UTC, KST 환산 시 6/13 06:21이나 성명·보도는 6/12 사건으로 표기. 지시 수령(21:21 UTC) → 약 3.5h 후 상태페이지 인시던트(6/13 00:50 UTC) 게시로 시간대 정합.",
+      "source": "Anthropic 공식 성명 본문",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "A",
+      "category_label": "공식",
+      "title": "공개 중단 공식 성명 게시 (anthropic.com/news/fable-mythos-access)",
+      "detail": "지시 준수하되 반대 표명. jailbreak를 \"narrow·non-universal\"로 규정, \"no universal jailbreak found\" 명시, 타 공개 모델(OpenAI GPT-5.5 거명)도 동일 능력 주장. \"24시간 내 추가 세부사항 공유\" 약속. 그 외 모든 모델 무영향. 단 24h 후속 약속은 6/15 공식 채널 미이행·미확인(🟠/❓).",
+      "source": "Anthropic 공식",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "@AnthropicAI(공식) X 운영 공지",
+      "detail": "\"기존 Fable 5 세션 종료, Opus 4.8로 폴백.\" 9to5Mac 6/12 인용. 소셜·공식.",
+      "source": "@AnthropicAI X / 9to5Mac",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "Reuters \"Anthropic disables top-tier AI models\"",
+      "detail": "바이라인 Mrinmay Dey·Jeffrey Dastin·Chris Thomas. 사건 당일 통신사 스트레이트. 차단 대상 용어 상충: 공식·Reuters \"foreign national(개인)\" vs The Verge \"foreign nations(국가)\" — 공식 표현 채택.",
+      "source": "Reuters",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "CNBC \"Anthropic disables access… to comply with directive\"",
+      "detail": "URL 슬러그 6/12. 사건 당일 보도.",
+      "source": "CNBC",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-12",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "WSJ \"외국인 사용 금지 후 최상위 모델 중단\" 보도",
+      "detail": "6/12~13 보도.",
+      "source": "WSJ (미디어)",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": "09:50",
+      "orig_time": "2026-06-13 00:50 UTC",
+      "category": "A",
+      "category_label": "공식",
+      "title": "상태페이지 중단 인시던트(Monitoring) 게시",
+      "detail": "제목 \"We've suspended access to Claude Mythos 5 and Claude Fable 5.\" status.claude.com.",
+      "source": "status.claude.com",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": "09:58",
+      "orig_time": "06-13 00:58 UTC",
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN 상태페이지 스레드 게시 (id 48511121, u/jesse_dot_id)",
+      "detail": "253 pts / 5 댓글(메인 스레드로 통합).",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "★ HN 메인 중단 토론 스레드 (id 48511072, u/Dylan1312) — 이슈 피크",
+      "detail": "3,126 pts / 2,293 댓글, 커뮤니티 최대 규모 = 이슈 피크. 톤: 냉소·비판 지배(\"자업자득\" 규제 포획 프레임 / 차단의 역설적 마케팅 효과 / \"foreign national\" 실행·검증 회의 / 미국 AI=공급망 리스크).",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": true
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "소셜(X) 반응 확산 피크",
+      "detail": "Testing Catalog(@testingcatalog) 속보 → AI 인플루언서 7인 인용 확산(Scoble·Vembu·Chubby·Finn·Curran·Tregaskes 등). 확인 8건 중 부정 5·중립 3·긍정 0. 3대 내러티브: 정부 개입 선례 위험 / 기술 주권·비미국 차단 모순 / 클로즈드 모델 의존 각성. 인게이지먼트 수치는 ❓미확인(원본 플랫폼 차단). Testing Catalog 임베드 경유로 1차 미도달이어 medium 적용.",
+      "source": "Testing Catalog 임베드 경유",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": "12:59",
+      "orig_time": "06-13 03:59 UTC",
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN isaacus 스레드 게시 (id 48512915)",
+      "detail": "98 pts. 오픈소스·온프레미스 대안 담론.",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "TechCrunch(MSN 경유) \"안전 경고가 역효과(backfired)\" 분석",
+      "detail": "Anthropic \"narrow jailbreak\" 반박 인용. 인용은 🟢이나 프레임은 🟡로 보수 등급 적용.",
+      "source": "TechCrunch (MSN 경유)",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "TechTimes \"Fable 5 오프라인, 이제 환불 차례\"",
+      "detail": "소비자 피해·환불 프레임.",
+      "source": "TechTimes",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-13",
+      "time_kst": "01:27",
+      "orig_time": "06-13 16:27 UTC",
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "(미확인 루머성) HN \"US ban… related to Amazon researchers jailbreak\" 스레드 (id 48518776, u/maxloh)",
+      "detail": "12 pts. 커뮤니티 자체가 \"원 출처 WSJ 미링크\" 지적하며 루머로 취급. 원시각 06-13 16:27 UTC(KST 환산 시 다음날 01:27). 스레드 실존은 🟡, 주장은 이해충돌(⚠️).",
+      "source": "Hacker News",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-14",
+      "time_kst": "17:07",
+      "orig_time": "06-14 08:07 UTC",
+      "category": "B",
+      "category_label": "미디어",
+      "title": "BeInCrypto(Yahoo 신디케이션) \"Amazon Warning Triggered Anthropic's Shutdown\"",
+      "detail": "저자 Kamina Bashir. Amazon CEO Andy Jassy가 Fable 5 취약점을 트럼프 행정부에 경고, 이 제보가 셧다운 방아쇠라는 보도. ⚠️⚠️ 이해충돌 필수 표기: Amazon은 Anthropic 최대 투자자(~$13B)·이사·AWS 인프라 제공자·잠재 경쟁자. Jassy 직접 인용문은 미확인(행위만 보도), 행정부 소스 단일 계통. 신고 대상 인물 상충(Bessent vs Cairncross+Lutnick). \"복수 매체가 보도한 주장\"으로 한정, 단정 금지.",
+      "source": "BeInCrypto (Yahoo 신디케이션)",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-14",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "Ars Technica·VentureBeat·HealthcareInfoSecurity·Mathrubhumi 확산 보도",
+      "detail": "Ars Technica \"트럼프 행정부 지시 후 Fable·Mythos 셧다운\" / VentureBeat \"전면 차단, 기업 대응 가이드\" 등 확산 보도. 검색엔진 색인 기반.",
+      "source": "미디어 (다수)",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-14",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN 산발 사용자 반응",
+      "detail": "u/bbippin·u/thatsgcasey \"차단 아쉬움\", u/hedora \"시민권 확인·외국 직원 차단 시 복원 가능?\"(냉소·실행론).",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-15",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "B",
+      "category_label": "미디어",
+      "title": "WSJ \"Anthropic dispatches staff to D.C., racing to resolve AI export restrictions\"",
+      "detail": "수출 제한 해제 협상을 위한 D.C. 인력 급파 후속 보도. 사건이 정책 협상 국면으로 전개됨을 시사. 검색 색인 \"6 hours ago\" 기준.",
+      "source": "WSJ",
+      "confidence": "medium",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-15",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "C",
+      "category_label": "커뮤니티",
+      "title": "HN 사용자 u/hodgehog11 \"Opus로 돌아갔으나 Fable이 하던 작업을 못 한다\"",
+      "detail": "능력 격차로 인한 업무 품질 저하 호소(차단 지속 영향).",
+      "source": "Hacker News",
+      "confidence": "high",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-15",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "A",
+      "category_label": "공식",
+      "title": "(미확인) 약속된 \"24시간 후속 발표\"가 공식 채널에 미게시",
+      "detail": "뉴스룸·성명 페이지에 미게시. 단, 접근 불가한 X 채널 가능성 존재 → \"공식 채널 미확인\"으로 한정(부존재 단정 금지).",
+      "source": "Anthropic 공식 채널 미확인",
+      "confidence": "unverified",
+      "is_peak": false
+    },
+    {
+      "date_kst": "2026-06-23",
+      "time_kst": null,
+      "orig_time": null,
+      "category": "A",
+      "category_label": "공식",
+      "title": "(미확인·예정) Fable 5의 구독 플랜 제거 예정일",
+      "detail": "6/9 발표 당시 설계된 일정이나, 6/12 정부 셧다운 이후 이 일정의 현재 유효성은 별도 미확인(셧다운으로 무의미해졌을 가능성). 원 발표는 공식이나 현 유효성은 ❓.",
+      "source": "Anthropic 공식(원 발표) / 현 유효성 미확인",
+      "confidence": "low",
+      "is_peak": false
+    }
+  ],
+  "reaction_speed": [
+    {
+      "from": "출시(6/9)",
+      "to": "1차 반발(6/10)",
+      "duration": "약 1일",
+      "note": "사일런트 세이프가드·데이터 보존·토큰 소모가 출시 직후 즉각 쟁점화. 6/10 Decrypt \"Internet is furious\"."
+    },
+    {
+      "from": "출시(6/9)",
+      "to": "첫 커뮤니티 반응",
+      "duration": "당일",
+      "note": "6/9 HN 런칭 스레드(id 48463808, 2,621 pts) 즉시 형성."
+    },
+    {
+      "from": "출시(6/9)",
+      "to": "벤치마크 반박(6/11)",
+      "duration": "약 2일",
+      "note": "6/11 HN endorlabs \"mid-tier\"(id 48492210) — 회사 SOTA 주장과 상충."
+    },
+    {
+      "from": "사일런트 세이프가드 사과(6/12)",
+      "to": "정부 셧다운(6/12 동일일)",
+      "duration": "같은 날",
+      "note": "같은 날 두 사건 연쇄. 사과 직후 더 큰 규제 충격이 사건을 덮어씀."
+    },
+    {
+      "from": "공식 중단 성명(6/12)",
+      "to": "첫 언론 보도",
+      "duration": "수 시간 이내(당일)",
+      "note": "성명 게시(6/12) 당일 Reuters·CNBC 보도(둘 다 6/12 슬러그/날짜). 성명과 보도가 사실상 동시 진행."
+    },
+    {
+      "from": "공식 중단 성명(6/12)",
+      "to": "첫 커뮤니티 반응",
+      "duration": "약 3~4시간",
+      "note": "상태페이지 인시던트(6/13 00:50 UTC) 게시 8분 후 HN 스레드(00:58 UTC, id 48511121). 지시 수령(21:21 UTC) 기준 약 3.6h 후."
+    },
+    {
+      "from": "공식 중단 성명(6/12)",
+      "to": "첫 소셜 확산",
+      "duration": "수 시간~익일",
+      "note": "@AnthropicAI 운영 공지 6/12 당일 → Testing Catalog 속보·인플루언서 인용은 6/13 집중."
+    },
+    {
+      "from": "정부 셧다운(6/12 저녁 ET)",
+      "to": "이슈 피크(6/13)",
+      "duration": "약 12~24시간",
+      "note": "HN 메인 스레드(id 48511072) 3,126 pts / 2,293 댓글 = 전 플랫폼 최대 규모. 동일 6/13에 X 인플루언서 확산도 정점. 발생 후 약 12~24시간 내 폭발."
+    },
+    {
+      "from": "피크(6/13)",
+      "to": "협상 국면 전환(6/15)",
+      "duration": "약 2일",
+      "note": "WSJ D.C. 인력 급파 보도로 사건이 정책 협상 단계로 이행."
+    }
+  ]
+}

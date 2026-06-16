@@ -1,0 +1,38 @@
+H1	3.5일의 공개 창에서 사람들이 Fable 5 / Mythos 5로 실제로 만든 결과물
+F0	Fable 5로 바이브코딩한 앱·게임·오픈소스
+F1	단일 프롬프트로 만든 데모·그래픽·3D
+F2	Fable을 통합·운용하거나 자율 코딩·오픈소스에 기여한 결과물
+F3	Fable이 생성한 비주얼·아트·3D 시각화
+F4	기존 SW를 다른 타깃으로 원샷 변환
+F5	셧다운 자체를 소재로 한 창작
+F6	(수집 0건 — video 소스 구조적 차단)
+c01.bko	브라우저 바닐라-WoW 풍 마이크로 MMORPG. 9개 클래식 직업, 3개 존, 5인 인스턴스 던전, 파티/듀얼/거래, 영속 캐릭터, 무료 플레이. Fable로 이틀 만에 제작, Max 플랜 예산 약 93%(~$200) 소모. MIT 오픈소스.
+c02.bko	셧다운 전에 Fable로 생성한 80개 브라우저 미니게임 모음(다수 클론 — Tetris류 등; Cipher Lock 코드브레이커가 호평). 잘 다듬어지고 테마 일관성 있음. 제작자 해명: "Elixir로 에이전트·코드 오케스트레이션을 설계하고 claude code를 가드했다 — 내가 만든 것이 맞다."
+c03.bko	Fable이 만든 양치기 개 게임. 제작 과정을 정리한 lab 포스트 동반.
+c04.bko	"Claude Fabel 5"(오타)가 코딩한 게임 — "and it is good".
+c05.bko	게임 Soldat을 TypeScript로 포팅하려다, Fable이 봇 학습용 신경망/AI 트레이닝 시스템으로 발전시킴. 게임을 넘어 아레나 전투 AI 학습 환경으로 확장.
+c06.bko	Fable로 2시간 만에 Google을 클론하되, 텍스트 대신 TikTok 스타일 영상 결과를 반환하는 검색엔진. "검색을 다시 재밌게."
+c07.bko	Claude Mythos로 전체 사이트를 하루 만에 구축. 모델이 내려간 뒤 제작자는 Opus로 회귀해야 했음(셧다운의 실사용 영향 사례).
+c08.bko	브라우저 우주 시뮬레이션 게임(우주비행·채굴·교역·전투·절차적 행성·멀티플레이) — "Star Citizen보다 먼저 끝내자"는 농담형 챌린지. 모든 코드 라인을 Fable 5가 Claude Code를 구동해 작성. 데모 배포는 현재 다운(repo는 라이브).
+c09.bko	플레이 가능한 웹 기반 3D Flappy Bird 게임.
+c10.bko	100% 오리지널 디자인의 프리미엄 트레이딩 저널 웹앱. Fable 5가 제작.
+c11.bko	Etsy 셀러용 AI 그로스 플랫폼(경쟁사 분석·리스팅 최적화·트렌드 발굴·콘텐츠 생성). Next.js14·FastAPI·pgvector 스택, 전부 Fable 5가 구동. 데모 배포는 현재 다운(repo는 라이브).
+c12.bko	Claude Fable 5로 생성한 팩맨 게임(모바일 터치 지원). 1년 전 Grok/ChatGPT 대비 향상 강조.
+c13.bko	단일 자체완결 HTML 1개에 담은 GPU 유체역학 + 제너러티브 음악 "living canvas". Fable 5가 단일 프롬프트로 원샷 생성.
+c14.bko	카메라 영상을 10만 GPU 파티클로 변환, optical-flow 바람 효과. 단일 자체완결 HTML. Fable 5가 제작.
+c15.bko	적벽대전(208년) 전장 3D 재현 — 단일 HTML + Three.js. 9막 타임라인·영화적 카메라 운용·화공 특효(번체중문). 데모를 Fable 5가 생성.
+c16.bko	완전한 스위스 레버 이스케이프먼트 시계 무브먼트(기계식 시계 핵심 메커니즘)를 Three.js 3D로 생성. 일부 HN/커뮤니티에서 기하 유효성에 의문 제기. 1차 출처가 트위터인데 X 차단으로 제목·URL·게시일만 HN 경유 교차확인 — 트윗 본문·데모 영상은 미검증.
+c17.bko	다중 바이옴·낮/밤 사이클·여러 광석·동굴을 갖춘 풀 Minecraft 게임. 약 20분 만에 생성 주장. Financial Express가 묶어 보도. X 차단으로 매체 인용 제목·URL만 확인.
+c18.bko	151마리 1세대 포켓몬 클론: 실제 앞/뒤 스프라이트·파티 아이콘·울음소리·기본 스탯·타입·기술셋·진화 포함. 추론 약 1시간 주장. Financial Express가 묶어 보도. X 차단으로 매체 인용 제목·URL만 확인.
+c19.bko	thinking effort 레벨별(low/medium/high/xhigh/max)로 생성한 '자전거 탄 펠리컨' SVG 아트 5종 — effort에 따른 품질 변화 비교.
+c20.bko	WebGPU + three.js로 만든 4x4km 절차적 오픈월드 3D 환경(사전 에셋 0, 코드로만 생성). "약 99%를 모델이 작성" — Fable 5가 아키텍처·엔진·월드·디버깅·README까지 자율 세션으로 작성.
+c21.bko	Fable 5로 생성한 60+ 실험적 랜딩페이지·히어로 섹션·인터랙티브 프로토타입(각 프로젝트에 prompt.md 동봉). README: "이 repo의 코드는 Claude Fable 5로 생성됨."
+c22.bko	Fable 5가 Ladybird 브라우저를 단 한 번의 시도(원샷)로 WebAssembly에 포팅, 토큰 비용 약 $552. HN에서 비용·완성도 검증 방법 논쟁. X 차단으로 제목·비용·URL은 HN 제출/토론으로 교차확인 — 트윗 본문·실제 산출물은 미검증.
+c23.bko	CPython을 WebAssembly 샌드박스에서 실행하게 하는 13.9MB Python wheel(cpython_wasm-0.1.0). Brett Cannon의 cpython-wasi-build 기반으로 멀티턴 반복 빌드.
+c24.bko	LLM 라이브러리 릴리스 — tool-call 시스템 개선(pause-resume, 고유 tool ID, human-in-the-loop 승인 워크플로). Fable이 라이브러리 이슈 4건을 식별·구현.
+c25.bko	tool 실행 pause-resume용 human-in-the-loop 승인 메커니즘. 스트레치 골 과제 해결. Fable 5가 구현한 오픈소스 기여 PR.
+c26.bko	Go로 작성된 경량 코딩 에이전트 하네스(단일 정적 바이너리, 다수 LLM 프로바이더 빌트인). 릴리스가 Fable 5를 일시 추가: v0.2.25(06-09) "빌트인 카탈로그에 claude-fable-5 일시 추가", v0.2.27(06-10) Bedrock 카탈로그 추가.
+c27.bko	Fable이 오케스트레이션/리뷰하고 Codex가 빌드하는 에이전트 루프 — Fable 토큰 80% 절감.
+c28.bko	화면(데스크톱/클라우드VM/브라우저)을 제어해 컴퓨터 작업을 자동화하는 오픈소스 에이전트 앱(Claude Co-Work 대안), BYOK. About: "Claude Mythos 5가 만든 Claude Co-Work 오픈소스 대안."
+c29.bko	Anthropic의 정부 명령 중단 이후 Fable 5가 다시 온라인되면 즉시 알려주는 감시 도구(터미널·데스크톱·이메일·ntfy 전화 알림). Claude Max 구독으로 폴링, stdlib만 사용, 크로스플랫폼. 셧다운에 반응해 만든 도구.
+c30.bko	Fable 5 가용 여부를 알려주는 단일 목적 위트 사이트("it is not") — 셧다운 사건에 대한 메타 코멘트. Fable로 만든 것인지는 불명이라 meta로 분류. 현재 다운, Wayback으로 보존.

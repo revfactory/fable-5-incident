@@ -1,0 +1,142 @@
+{
+  "_meta": {
+    "source_files": [
+      "_workspace/04_sentiment_20260615.md"
+    ],
+    "extracted_note": "모든 비율은 수집된 제한적 샘플에 대한 정성 추정이며 모집단 대표 통계가 아니다. 영미 커뮤니티는 사실상 Hacker News 단일 플랫폼, 소셜은 Testing Catalog 매체 임베드 8건, 학계는 N=1에 의존한다. Reddit·Lemmy·Discord·Bluesky·LinkedIn·YouTube 및 영미 X 직접 검색은 봇 차단으로 미수집되어 결손이다. HN 플랫폼 편향(시니어 개발자·비판 성향)으로 전체 부정 비율이 상향되었을 수 있어 정량 해석 금지."
+  },
+  "overall": [
+    {
+      "label": "강한 긍정",
+      "emoji": "😍",
+      "pct": 3
+    },
+    {
+      "label": "긍정",
+      "emoji": "🙂",
+      "pct": 9
+    },
+    {
+      "label": "중립",
+      "emoji": "😐",
+      "pct": 27
+    },
+    {
+      "label": "부정",
+      "emoji": "😕",
+      "pct": 22
+    },
+    {
+      "label": "강한 부정",
+      "emoji": "😠",
+      "pct": 24
+    },
+    {
+      "label": "복합",
+      "emoji": "🤔",
+      "pct": 15
+    }
+  ],
+  "summary": {
+    "negative_total": 46,
+    "neutral": 27,
+    "mixed": 15,
+    "positive_total": 12
+  },
+  "by_group": [
+    {
+      "group": "영미 커뮤니티(Hacker News·실질 대표)",
+      "negative": 55,
+      "positive": 8,
+      "neutral": 27,
+      "note": "정성 추정(강한긍정4|긍정4|중립27|부정25|강한부정30|복합10). 강한부정 우세, 검열·연구자 권리·과도규제·메시지 모순 초점. HN 단일 플랫폼·비판 성향 편향 감안."
+    },
+    {
+      "group": "국내 커뮤니티(클리앙·velog·pytorch.kr·GeekNews)",
+      "negative": 32,
+      "positive": 23,
+      "neutral": 35,
+      "note": "정성 추정(강한긍정5|긍정18|중립35|부정22|강한부정10|복합10). 영미권보다 중립·긍정(산업 기회론) 뚜렷이 높음. 부정은 주로 토큰 비용 폭증·폴백 투명성."
+    },
+    {
+      "group": "AI 연구자/학계",
+      "negative": 100,
+      "positive": 0,
+      "neutral": 0,
+      "note": "표본 극빈(N=1, Andy Arditi). 단일 표본이라 분포 무의미 — 사실상 학계 침묵. 6/10 선행 논란 대상·Anthropic 펠로우 단서 병기 필요."
+    },
+    {
+      "group": "AI 업계/투자자",
+      "negative": 39,
+      "positive": 11,
+      "neutral": 40,
+      "note": "정성 추정(강한긍정3|긍정8|중립40|부정14|강한부정25|복합10). 경쟁사 전면 침묵이 중립 비중 끌어올림. 핵심 부정은 내부(Amazon/Jassy 이해충돌, David Sacks 비판)."
+    },
+    {
+      "group": "일반 소셜미디어(X·Testing Catalog 임베드 8건)",
+      "negative": 62,
+      "positive": 0,
+      "neutral": 38,
+      "note": "정성 추정(강한긍정0|긍정0|중립38|부정12|강한부정50|복합0). 확인 8건 중 부정5·중립3·긍정0. 강한부정 우세, 정부 개입 선례 위험·기술 주권 초점."
+    },
+    {
+      "group": "언론 논조(영미 미디어 15+건)",
+      "negative": 25,
+      "positive": 5,
+      "neutral": 55,
+      "note": "정성 추정(강한긍정0|긍정5|중립55|부정10|강한부정15|복합15). 중립/스트레이트 과반. 비판 프레임은 TechCrunch·Decrypt·TechTimes, 국가안보·소비자 피해 초점."
+    },
+    {
+      "group": "Reddit 영어 커뮤니티",
+      "negative": null,
+      "positive": null,
+      "neutral": null,
+      "note": "미수집(N/A). Reddit/Lemmy/Discord 봇 차단으로 직접 수집 불가. 영미 커뮤니티 표본의 결손으로 HN으로 대체."
+    }
+  ],
+  "domestic_vs_global": [
+    {
+      "axis": "지배 프레임",
+      "global": "검열·연구자 권리·과도규제·표현 자유",
+      "domestic": "소버린 AI(자국 AI 주권)·반도체(HBM) 수혜"
+    },
+    {
+      "axis": "사건 해석",
+      "global": "Anthropic \"자업자득\"(SB-53 자초), 정부 통제 선례 위험",
+      "domestic": "미국發 공급망 리스크 → 한국 산업 기회/리스크로 번역"
+    },
+    {
+      "axis": "감정 톤",
+      "global": "냉소·분노 우세, 긍정 희박",
+      "domestic": "우려+낙관 혼재, 중립·기회론 비중 높음"
+    },
+    {
+      "axis": "특수 신호",
+      "global": "\"foreign national\" 법적 회의, 차단=역설적 마케팅론",
+      "domestic": "삼성·SK하이닉스·SKT·KISA의 Glasswing 직접 노출, HBM 슈퍼사이클론"
+    },
+    {
+      "axis": "미국 정부에 대한 시각",
+      "global": "과도개입/투자 불확실성 비판",
+      "domestic": "정치적 음모론·기업 때리기 해석(클리앙) 추가"
+    }
+  ],
+  "trend": [
+    {
+      "phase": "발표 직후(0~6h, 6/12 저녁)",
+      "desc": "충격·속보 확산. 중립(속보)→부정 급전환. Testing Catalog가 \"비미국 시민 차단\" 프레임으로 최초 확산, 운영 공지(Opus 4.8 폴백)는 중립."
+    },
+    {
+      "phase": "초기 반응기(6~24h, 6/13)",
+      "desc": "부정 정점. HN 메인 스레드(2,293댓글)에서 \"자업자득\"·냉소·환불 문의 폭발. X 인플루언서 가담으로 \"선례 위험\"·\"기술 주권\" 담론 격상. 강한부정 최고치."
+    },
+    {
+      "phase": "확산기(24~48h, 6/13~6/14)",
+      "desc": "부정 유지 + 분석·내러티브화. Amazon/Jassy 트리거설(이해충돌), \"차단=역설적 마케팅\" 분석, 국내 소버린 AI·HBM 기회론 본격 등장. 감정에서 프레임 경쟁으로 이동."
+    },
+    {
+      "phase": "안정기(48~72h, 6/14~6/15)",
+      "desc": "톤 다소 진정·실무화. WSJ \"D.C.에 인력 급파\" 후속으로 정책 협상 국면 인식. 국내는 지정학 확장. 분노 잔존하나 \"다음 전개 주시\" 관망세로 전환."
+    }
+  ]
+}

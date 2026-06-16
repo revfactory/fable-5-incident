@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p .claude/skills/fable5-showcase/references)",
+      "Bash(mkdir -p .claude/skills/fable5-showcase/assets)",
+      "Bash(mkdir -p .claude/skills/fable5-gallery/references)",
+      "Bash(mkdir -p .claude/skills/fable5-gallery/assets)"
+    ]
+  }
+}

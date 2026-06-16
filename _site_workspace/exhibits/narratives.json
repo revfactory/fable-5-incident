@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "source_files": [
+      "_workspace/05_report_20260615.md (§4-4)",
+      "_workspace/04_sentiment_20260615.md (지배적 내러티브)"
+    ],
+    "extracted_note": "보고서 §4-4의 핵심 4개 내러티브를 is_primary:true로, 보조 서사 '이해충돌의 셧다운'을 is_primary:false로 추출. 제목·설명은 원문 충실(의미 변형 없이 압축). scope는 원문의 범위 표기('가장 광범위·교차 집단적', '영미권 핵심' 등)를 보존."
+  },
+  "narratives": [
+    {
+      "rank": 1,
+      "title": "자업자득 / 안전 경고의 역효과",
+      "desc": "Anthropic이 규제를 공개 지지하고 위험성을 강조해 온 만큼 차단을 자초했다는 냉소. TechCrunch 'safety warnings backfired'와 동일 프레임. SB-53 입법 지지·'Mythos는 너무 위험하다'던 과거 입장이 정부 차단의 명분으로 작용했다는 인식이 영미 커뮤니티를 관통했다.",
+      "scope": "가장 광범위·교차 집단적",
+      "is_primary": true
+    },
+    {
+      "rank": 2,
+      "title": "정부 개입의 선례 위험 / 표현·접근의 자유",
+      "desc": "상업 모델의 정부 리콜이 향후 AI 거버넌스의 위험한 선례라는 경고(Chubby·Scoble 'unprecedented/precedent'). 'foreign national' 차단의 실행·검증 불가능성(Karpathy 영주권 모순, USC Title 8 법적 회의)과 결합.",
+      "scope": "영미권 핵심",
+      "is_primary": true
+    },
+    {
+      "rank": 3,
+      "title": "미국 AI = 공급망 리스크 → 소버린 AI / 주권",
+      "desc": "미국 랩을 신뢰 불가 공급망으로 재평가. 국내에서는 반도체(HBM) 수혜론 + 한국 기관(삼성·SK하이닉스·SKT·KISA) Glasswing 노출(ZDNet Korea 단독·미확인)로 변주되어 가장 강한 국내 특수 서사. 영미권에선 오픈웨이트/온프레미스 대안 담론으로 나타남.",
+      "scope": "국내 최강 특수 서사 / 영미권은 오픈 대안 담론",
+      "is_primary": true
+    },
+    {
+      "rank": 4,
+      "title": "차단의 역설적 마케팅 / 강력함의 증거",
+      "desc": "정부가 막을 만큼 위험·강력하다는 인식이 오히려 모델 위상을 높인다는 냉소적 분석(HN cobbal 등). '공포 마케팅에 낚였다'는 반대 냉소와 공존.",
+      "scope": "냉소적 분석, 커뮤니티 교차",
+      "is_primary": true
+    },
+    {
+      "rank": 5,
+      "title": "이해충돌의 셧다운",
+      "desc": "최대 투자자·이사·인프라 제공자·잠재 경쟁자를 겸한 Amazon(Jassy)이 신고로 셧다운을 촉발했다는 구조적 아이러니. 단 Jassy 직접 인용 부재·인물 상충·이해충돌로 인해 '보도된 주장'으로만 성립한다.",
+      "scope": "산업/투자 집단·국내 매체가 강조 (보조 서사)",
+      "is_primary": false
+    }
+  ]
+}

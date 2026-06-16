@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!--
+  Fable 5 Incident Archive — 자체완결 정적 쇼케이스.
+  외부 CDN/프레임워크/빌드툴 0. data.js(window.EXHIBITS) + app.js(vanilla)로 렌더.
+  file:// 로 바로 열림. 다크테크/터미널 미학.
+-->
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fable 5 Incident Archive — 공개 제한 사건 리서치 쇼케이스</title>
+  <meta name="description" content="Anthropic Fable 5 / Mythos 5 공개 제한 사건에 대한 다중 에이전트 리서치 쇼케이스. 타임라인·감성·내러티브·팩트체크·출처." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 미세 그리드 배경 레이어 -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#hero">본문으로 건너뛰기</a>
+
+  <!-- 상단 고정 nav -->
+  <header class="site-nav">
+    <a class="nav-brand" href="#hero">fable5://incident-archive</a>
+    <nav aria-label="섹션 내비게이션">
+      <a href="#facts">facts</a>
+      <a href="#timeline">timeline</a>
+      <a href="#sentiment">sentiment</a>
+      <a href="#narratives">narratives</a>
+      <a href="#quotes">quotes</a>
+      <a href="#factcheck">verify</a>
+      <a href="#sources">sources</a>
+    </nav>
+    <span class="nav-status" id="nav-status" aria-hidden="true">● ARCHIVED</span>
+  </header>
+
+  <main>
+    <!-- 1. Hero / boot sequence -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <pre class="boot-log" id="boot-log" aria-label="시스템 부팅 로그"></pre>
+        <div class="hero-reveal" id="hero-reveal">
+          <p class="hero-kicker">FABLE 5 INCIDENT ARCHIVE</p>
+          <h1 class="hero-title" id="hero-title"></h1>
+          <p class="hero-sub"></p>
+          <dl class="hero-stats" id="hero-stats" aria-label="대표 통계"></dl>
+          <p class="hero-handoff" id="hero-handoff"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 핵심 사실 카드 -->
+    <section id="facts" class="section" aria-labelledby="facts-h">
+      <h2 class="section-title" id="facts-h"><span class="prompt">$</span> cat keyfacts.json<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead" id="facts-lead"></p>
+      <div class="facts-grid" id="facts-grid"></div>
+      <p class="section-foot" id="facts-foot"></p>
+    </section>
+
+    <!-- 3. 인터랙티브 타임라인 -->
+    <section id="timeline" class="section" aria-labelledby="timeline-h">
+      <h2 class="section-title" id="timeline-h"><span class="prompt">$</span> tail -f timeline.log<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead">출시(6/9) → 셧다운(6/12) → 협상(6/15). 카테고리로 필터하세요.</p>
+      <div class="timeline-filters" id="timeline-filters" role="group" aria-label="타임라인 카테고리 필터"></div>
+      <ol class="timeline" id="timeline-list"></ol>
+      <details class="reaction-speed-wrap">
+        <summary>반응 속도 분석 — 사건 간 경과 시간</summary>
+        <div class="reaction-speed" id="reaction-speed"></div>
+      </details>
+    </section>
+
+    <!-- 4. 감성 대시보드 -->
+    <section id="sentiment" class="section" aria-labelledby="sentiment-h">
+      <h2 class="section-title" id="sentiment-h"><span class="prompt">$</span> cat sentiment.json | grep --domestic-vs-global<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead" id="sentiment-lead"></p>
+
+      <div class="sentiment-grid">
+        <figure class="sentiment-donut card" id="sentiment-donut"></figure>
+        <div class="sentiment-groups card" id="sentiment-groups"></div>
+      </div>
+      <p class="chart-caption" id="sentiment-caption"></p>
+
+      <h3 class="subhead"><span class="prompt">▸</span> domestic_vs_global — 같은 사건, 갈라진 해석</h3>
+      <div class="domestic-global" id="domestic-global"></div>
+
+      <h3 class="subhead"><span class="prompt">▸</span> trend — 4단계 감성 추이</h3>
+      <ol class="trend" id="sentiment-trend"></ol>
+    </section>
+
+    <!-- 5. 지배 내러티브 -->
+    <section id="narratives" class="section" aria-labelledby="narratives-h">
+      <h2 class="section-title" id="narratives-h"><span class="prompt">$</span> cat narratives.json<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead">사건을 지배한 프레임. 1~4는 핵심 서사, 5는 보조 서사.</p>
+      <div class="narratives-grid" id="narratives-grid"></div>
+    </section>
+
+    <!-- 6. 반응 인용 월 -->
+    <section id="quotes" class="section" aria-labelledby="quotes-h">
+      <h2 class="section-title" id="quotes-h"><span class="prompt">$</span> grep -r "voices" ./channels<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead">채널별 원문 목소리. 영문은 원문 + 한국어 병기.</p>
+      <div class="quote-tabs" id="quote-tabs" role="tablist" aria-label="인용 채널 필터"></div>
+      <div class="quote-wall" id="quote-wall"></div>
+    </section>
+
+    <!-- 7. 신뢰도·팩트체크 패널 -->
+    <section id="factcheck" class="section" aria-labelledby="factcheck-h">
+      <h2 class="section-title" id="factcheck-h"><span class="prompt">$</span> ./verify --cross-ref<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead" id="factcheck-lead"></p>
+      <figure class="grade-summary card" id="grade-summary"></figure>
+      <h3 class="subhead"><span class="prompt">▸</span> warnings — 주의 항목 (C-1 ~ C-6)</h3>
+      <div class="warnings" id="warnings"></div>
+    </section>
+
+    <!-- 8. 출처 투명성 -->
+    <section id="sources" class="section" aria-labelledby="sources-h">
+      <h2 class="section-title" id="sources-h"><span class="prompt">$</span> ls -R ./sources<span class="cursor" aria-hidden="true"></span></h2>
+      <p class="section-lead">전체 출처(6분류). 신뢰도 등급으로 필터하세요.</p>
+      <div class="source-filters" id="source-filters" role="group" aria-label="출처 신뢰도 필터"></div>
+      <div class="source-list" id="source-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-meta">Fable 5 Incident Archive · 데이터 기준 2026-06-09 → 2026-06-15 (KST) · 12 research agents · 4 phases · cross-ref only (WebSearch 비활성 환경)</p>
+    <p class="footer-note">본 사이트는 Fable 5 <em>공개 제한 사건</em>에 대한 리서치 쇼케이스이며, 모든 수치·인용·URL은 _workspace 리서치 산출물에서 그대로 추출됨. 감성 비율은 수집된 제한적 샘플의 정성 추정이며 모집단 대표 통계가 아니다.</p>
+  </footer>
+
+  <noscript>
+    <p style="padding:2rem;color:#e6edf3;background:#11161c;border:1px solid #232c36;margin:2rem;border-radius:4px;font-family:monospace;">
+      이 쇼케이스는 JavaScript로 데이터를 렌더링합니다. data.js / app.js가 차단되었습니다. 브라우저의 스크립트를 허용해 주세요.
+    </p>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
